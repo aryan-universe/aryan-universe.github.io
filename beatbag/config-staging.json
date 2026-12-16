@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "minAppVersion": "2.3.3",
+ "safeMode": false,
+ "an": {
+  "on": true
+ },
+ "ads": {
+  "banner": true,
+  "bannerCount": true,
+  "bannerTimer": true,
+  "bannerReport": true
+ },
+ "defaults": {
+  "ekaCity": ""
+ },
+ "msg": {
+  "on": true,
+  "id": "stg1",
+  "text": "Tester config is active. Hare Krishna!",
+  "link": "",
+  "from": "",
+  "to": ""
+ },
+ "rules": [
+  {
+   "if": {
+    "area": [
+     "Beed"
+    ]
+   },
+   "set": {
+    "ads.bannerCount": true
+   }
+  }
+ ]
+}
