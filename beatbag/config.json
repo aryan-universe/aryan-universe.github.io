@@ -1,0 +1,18 @@
+{
+ "v": 1,
+ "minAppVersion": "2.3.3",
+ "safeMode": false,
+ "an": {
+  "on": true
+ },
+ "ads": {
+  "banner": false,
+  "bannerCount": false,
+  "bannerTimer": false,
+  "bannerReport": false
+ },
+ "defaults": {
+  "ekaCity": ""
+ },
+ "rules": []
+}
